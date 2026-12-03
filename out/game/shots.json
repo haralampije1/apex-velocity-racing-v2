@@ -1,5 +1,0 @@
-{
-  "start": { "url": "?shot=start", "description": "Title screen" },
-  "track": { "url": "?shot=track", "description": "Track selection screen" },
-  "race": { "url": "?shot=race", "description": "Racing on Grand Circuit" }
-}
